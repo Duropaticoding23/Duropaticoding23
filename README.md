@@ -1,3 +1,4 @@
+![logo](https://github.com/Duropaticoding23/Duropaticoding23/blob/main/github%20banner.png)
 <h1 align="center">Hi 👋, I'm Duropati Rathi</h1>
 <h3 align="center">I am passionate about Data Science & AI/ML Enthusiast</h3>
 
