@@ -2,6 +2,8 @@
 <h1 align="center">Hi 👋, I'm Duropati Rathi</h1>
 <h3 align="center">I am passionate about Data Science & AI/ML Enthusiast</h3>
 
+
+<img align="right" src="https://img.magnific.com/free-photo/celebration-labour-day-with-3d-cartoon-portrait-working-woman_23-2151306563.jpg?semt=ais_hybrid&w=740&q=80" alt="Coding" width="400">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=duropaticoding23&label=Profile%20views&color=0e75b6&style=flat" alt="duropaticoding23" /> </p>
 
 - 🌱 I’m currently learning **Frameworks, tools, and algorithms**
